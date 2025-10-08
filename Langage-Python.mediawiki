@@ -8,7 +8,7 @@ Python a été créé à la fin des années 1980 par Guido van Rossum, un progra
 
 
 === ''' IDE ''' ===
-{{https://basthon.fr/}}
+[https://basthon.fr/ Basthon - Exécuter du code Python en ligne]
 
 
 === ''' Logo ''' ===
