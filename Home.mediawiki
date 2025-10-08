@@ -14,6 +14,16 @@ Python a été créé à la fin des années 1980 par Guido van Rossum, un progra
 [[https://github.com/IUT-Aix-Informatique/TD1_R103/blob/main/Logo.png]]
 
 
+
+== '''Popularité et usages''' ==
+Python est aujourd’hui utilisé dans de nombreux domaines :
+* la science des données (NumPy, pandas, matplotlib)
+* le machine learning (TensorFlow, PyTorch)
+* le développement web (Django, Flask)
+* l’automatisation et le scripting
+* l’enseignement de la programmation
+
+
 == '''Sources''' ==
 * [https://www.python.org/doc/essays/history/ Python.org - History of Python]
 * [https://fr.wikipedia.org/wiki/Python_(langage) Wikipédia - Python (langage)]
