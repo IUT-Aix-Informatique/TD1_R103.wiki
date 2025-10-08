@@ -1,5 +1,3 @@
-== '''Welcome to the TD1_R103 wiki!''' ==
-
 __TOC__
 
 <h2 style="color:darkgreen;">Python</h2>
