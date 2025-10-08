@@ -1,4 +1,4 @@
-== Introduction ==
+''' Introduction '''
 Le langage Python est un langage de programmation interprété, interactif et orienté objet. Il est reconnu pour sa syntaxe claire, sa lisibilité et sa grande polyvalence. Python est aujourd’hui l’un des langages les plus utilisés dans le monde, notamment dans les domaines de la science des données, du développement web, de l’intelligence artificielle et de l’enseignement.
 
 
