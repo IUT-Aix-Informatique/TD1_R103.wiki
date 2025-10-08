@@ -11,3 +11,10 @@ Python a été créé à la fin des années 1980 par Guido van Rossum, un progra
 [[https://github.com/IUT-Aix-Informatique/TD1_R103/blob/main/Logo.png]]
 
 
+== '''Sources''' ==
+* [https://www.python.org/doc/essays/history/ Python.org - History of Python]
+* [https://fr.wikipedia.org/wiki/Python_(langage) Wikipédia - Python (langage)]
+* [https://gvanrossum.github.io/ Guido van Rossum - Créateur de Python]
+
+
+
