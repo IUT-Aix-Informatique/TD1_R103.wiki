@@ -11,7 +11,7 @@ Python a été créé à la fin des années 1980 par Guido van Rossum, un progra
 
 
 === ''' Logo ''' ===
-[[Fichier:Logo.png | center | 30px]]
+[[https://github.com/IUT-Aix-Informatique/TD1_R103/blob/main/Logo.png | 30px]]
 
 
 
