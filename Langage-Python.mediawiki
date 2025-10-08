@@ -4,11 +4,12 @@ Le langage Python est un langage de programmation interprété, interactif et or
 
 == Origines ==
 Python a été créé à la fin des années 1980 par Guido van Rossum, un programmeur néerlandais travaillant au Centrum Wiskunde & Informatica (CWI) à Amsterdam. Il souhaitait concevoir un langage simple et intuitif, tout en étant puissant et extensible.
+<!-- Insertion trop moche de l'image -->
 <!-- //![guido](https://github.com/user-attachments/assets/1585c6a5-a76f-4b67-b79c-e86ef205088c) -->
 
 
 === ''' IDE ''' ===
-[https://basthon.fr/ Basthon - Exécuter du code Python en ligne]
+[https://basthon.fr/ Basthon - <ref>Exécuter du code Python en ligne]
 
 
 === ''' Logo ''' ===
